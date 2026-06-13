@@ -1,0 +1,10 @@
+torch>=2.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+xgboost
+rapidfuzz
+jupyter

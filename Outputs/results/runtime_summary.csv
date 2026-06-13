@@ -1,0 +1,21 @@
+Pair,Model,Seed,Runtime_Minutes
+Kpneumoniae_Carbapenems,Genomic-Only,42,0.8465580264727275
+Kpneumoniae_Carbapenems,KG-Only,42,0.5306682308514913
+Kpneumoniae_Carbapenems,No-Attention,42,0.49329739014307655
+Kpneumoniae_Carbapenems,Routing-Disabled,42,2.23317684729894
+Kpneumoniae_Carbapenems,Full NeSy-AMR,42,1.4041131814320882
+Mtuberculosis_Isoniazid,Genomic-Only,42,0.9967027584711711
+Mtuberculosis_Isoniazid,KG-Only,42,0.8894065976142883
+Mtuberculosis_Isoniazid,No-Attention,42,0.8044808785120646
+Mtuberculosis_Isoniazid,Routing-Disabled,42,1.0143378019332885
+Mtuberculosis_Isoniazid,Full NeSy-AMR,42,1.1832610567410786
+Abaumannii_Carbapenem,Genomic-Only,42,1.1779422084490458
+Abaumannii_Carbapenem,KG-Only,42,1.370847256978353
+Abaumannii_Carbapenem,No-Attention,42,1.5614169716835022
+Abaumannii_Carbapenem,Routing-Disabled,42,1.5699592630068462
+Abaumannii_Carbapenem,Full NeSy-AMR,42,1.8095523834228515
+Ecoli_Multidrug,Genomic-Only,42,0.4333720604578654
+Ecoli_Multidrug,KG-Only,42,0.402811074256897
+Ecoli_Multidrug,No-Attention,42,0.6236440380414326
+Ecoli_Multidrug,Routing-Disabled,42,0.5682630221048991
+Ecoli_Multidrug,Full NeSy-AMR,42,2.2316331466039023

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Trained model weights (too large for GitHub — use GitHub Releases or Zenodo)
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# Large data files
+*.npz
+*.npy
+*.fasta
+*.fa
+*.fastq
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Environment
+.env
+.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output dumps you don't want tracked
+*.log
+*.tmp
